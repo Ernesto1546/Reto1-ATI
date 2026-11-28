@@ -139,10 +139,25 @@
             border-radius: 8px;
             overflow: hidden;
             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-            text-decoration: none; /* Quita el subrayado del enlace */
+            text-decoration: none; 
             color: inherit;
             display: flex;
             flex-direction: column;
+            /*paso 12*/
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        /*paso 12*/
+        .tarjeta-est:hover {
+    
+            transform: scale(1.05) rotate(2deg); 
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
+            z-index: 10; 
+        }
+        /*paso 12*/
+        .tarjeta-est:hover .color-bar {
+            background-color: var(--accent-color); 
+            transition: background-color 0.3s ease; 
         }
 
         /*estandariza el tamaño de las fotos dentro de cada tarjeta de estudiante */
