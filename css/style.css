@@ -1,0 +1,324 @@
+        
+        @import url('_theme.css');
+        
+        /*------------------------------css index----------------------------------*/
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /*define la apariencia general de toda la página (<body>) y crea la estructura base para 
+          que el pie de página (<footer>) siempre se mantenga pegado abajo*/
+        .body-index {
+            font-family: var(--primary-font);
+            background-color: var(--grey-50);
+            color: var(--grey-800);
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+           
+        }
+
+        /*diseña el encabezado superior de la página (<header>), aplicándole el color principal de fondo*/
+        header {
+            background-color: var(--main-color);
+            
+            padding: 15px 30px;
+            
+        }
+        
+        /*alinea horizontalmente los elementos dentro de la barra de navegación (<nav>) y la 
+          centra en la pantalla*/
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+           
+        /*convierte el enlace del logotipo (.logo) en un título grande, blanco, en negrita y 
+          sin subrayado*/
+        .logo {
+            color: var(--white);
+            font-size: 3em;
+            font-weight: 700;
+            text-decoration: none;
+            font-family: var(--condensed-font);
+        }
+
+        /*reduce el tamaño del texto [UCV]*/
+        .logo .ucv {
+            font-size: 0.45em;        
+            font-weight: 400;         
+            vertical-align: baseline; 
+            margin: 0 -5px;           
+            letter-spacing: 0;       
+        }
+
+        /*coloca la caja de texto (<input>) y el botón (<button>) del buscador uno al lado 
+          del otro en una misma fila horizontal*/
+        .form-busq {
+            display: flex;
+        }
+
+        /*le da estilo al campo de texto (<input>) del formulario de búsqueda*/
+        .form-busq input {
+            padding: 10px 18px;               
+            border: none;
+            border-radius: 50px 0 0 50px;    
+            width: 300px;
+            font-family: var(--primary-font);
+            outline: none; 
+           
+        }
+
+        /*le da estilo al botón de búsqueda (<button>) del formulario de busqueda*/
+        .form-busq button {
+
+            padding: 10px 25px;              
+            background-color: var(--accent-color);
+            color: var(--white);
+            border: none;
+            border-radius: 0 50px 50px 0;     
+            cursor: pointer;
+            font-family: var(--primary-font);
+            font-weight: bold;
+            
+        }
+
+        /*crea un contenedor circular de 45x45 píxeles con el fondo de color azul 
+           y centra cualquier elemento que se coloque dentro*/
+        .circulo-usuario {
+            width: 45px;
+            height: 45px;
+            background-color: var(--accent-color); 
+            border-radius: 60%;        
+            display: flex;
+            justify-content: center;   
+            align-items: center;       
+        }
+
+        .icon-us {
+            height: 26px;
+            width: 40px;
+            
+        }
+
+        
+        .seccion-index {
+            flex: 1; 
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 30px 20px;
+            width: 100%;
+        }
+
+        /*le da estilo al encabezado principal de la sección (.titulo-semestre)*/
+        .titulo-semestre {
+            font-family: var(--condensed-font);
+            color: var(--grey-800);
+            margin-bottom: 25px;
+            font-size: 2em;
+        }
+
+        /*organiza los elementos dentro de .tabla-estudiantes en una cuadrícula de 
+          3 columnas del mismo ancho*/
+        .tabla-estudiantes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            
+        }
+
+        
+        .tarjeta-est {
+            background-color: var(--white);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            text-decoration: none; /* Quita el subrayado del enlace */
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /*estandariza el tamaño de las fotos dentro de cada tarjeta de estudiante */
+        .tarjeta-est img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            background-color: var(--grey-950); 
+        }
+
+        .info-tar {
+            padding: 0;
+            text-align: left;
+        }
+
+        /*le da estilo al título principal (<h3>) dentro del bloque de información (.info-tar)*/
+        .info-tar h3 {
+            font-family: var(--condensed-font);
+            font-size: 1.1em;
+            padding: 10px 15px;
+            color: var(--grey-950);
+        }
+
+        /* La barra de color abajo */
+        .color-bar {
+            height: 15px;
+            background-color: var(--main-color);
+            width: 100%;
+        }
+
+       
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--grey-50);
+            border-top: 1px solid var(--grey-400);
+            color: var(--grey-400);
+            font-size: 0.9em;
+        }
+
+        
+        
+        
+        
+        
+        
+        
+        /*-------------------------------css profile---------------------------------*/
+
+
+
+
+
+         .body-profile {
+            font-family: var(--primary-font); 
+            background-color: var(--grey-50); 
+            margin: 0;
+            color: var(--grey-800); 
+        }
+        
+
+
+        .seccion-profile {
+            
+            
+            margin: 0;
+            padding: 0;
+            width: 100%;
+           
+        }
+
+        
+        .tarjeta-pefil {
+            display: flex;
+            background-color: var(--white); /* Fondo blanco */
+            max-width: 1000px;
+            margin: 0; 
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
+            overflow: hidden; 
+        }
+
+        
+        .contenedor-imagen-perfil {
+            width: 35%; 
+            position: relative;
+            overflow: hidden; 
+            flex-shrink: 0;
+            
+        }
+
+        .img-perfil {
+            
+            width: calc(100% - 5px);
+            height: 100%;
+            object-fit: cover; 
+            border-bottom-right-radius: 85px;  
+            position: relative;
+            z-index: 2; 
+        }
+
+        /* La barra de color a la derecha de la imagen */
+        .contenedor-imagen-perfil::after {
+            content: "";
+            position: absolute; 
+            top: 0;
+            right: 0;
+            width: 85px; 
+            height: 100%;
+            background-color: var( --main-color); /* Azul claro */
+            z-index: 1;
+            
+        }
+
+        /* --- Lado Derecho: Información --- */
+        .info-perfil {
+            width: 65%;
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }   
+
+        .nombre-perfil {
+            font-family: var(--condensed-font); 
+            color: var(--main-color); 
+            margin-top: 0;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .descripcion-perfil {
+            font-family: var(--flex-font); 
+            font-style: italic;
+            line-height: 1.6;
+            color: var(--grey-800); 
+            margin-bottom: 20px;
+        }
+
+        .lista-perfil {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px 0;
+            display: grid;
+            grid-template-columns: 280px 1fr;  
+            row-gap: 8px; /* Separación entre filas */
+            column-gap: 15px; 
+        }
+
+        .lista-perfil li {
+            display: contents; 
+        }
+
+        .lista-perfil .etiq {
+            font-weight: 700;
+            color: var(--black);
+        }
+
+        
+        .lista-perfil .valor {
+            color: var(--grey-800);
+        }
+
+       
+        
+        .contacto-perfil a {/* Estilos del Enlace de Correo  */
+            color: var(--main-color); 
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        } 
+        
+         /* Cuando el enlace está ACTIVO (siendo clickeado) */
+        .contacto-perfil a:active {
+            color: var(--accent-color); 
+            text-decoration: underline;
+        }
+
+        
+        

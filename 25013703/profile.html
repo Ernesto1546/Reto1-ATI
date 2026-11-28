@@ -10,139 +10,32 @@
     <link rel="icon" sizes="192x192" href="../icon/logo-192x192.png">
     
     
-    <style>
-        
-        @import url('../css/_theme.css');
-
-        
-
-        
-        body {
-            font-family: var(--primary-font); 
-            background-color: var(--grey-50); 
-            margin: 0;
-            padding: 20px;
-            color: var(--grey-800); 
-        }
-
-        
-        .tarjeta-pefil {
-            display: flex;
-            background-color: var(--white); /* Fondo blanco */
-            max-width: 900px;
-            margin: 0 auto; 
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
-            border-radius: 8px; /* Bordes redondeados */
-            overflow: hidden; 
-        }
-
-        /* --- Lado Izquierdo: Imagen --- */
-        .contenedor-imagen-perfil {
-            width: 35%; 
-            position: relative;
-            overflow: hidden; 
-            flex-shrink: 0;
-            
-        }
-
-        .img-perfil {
-            
-            width: calc(100% - 5px);
-            height: 100%;
-            object-fit: cover; 
-            border-bottom-right-radius: 85px;  
-            position: relative;
-            z-index: 2; 
-        }
-
-        /* La barra de color a la derecha de la imagen */
-        .contenedor-imagen-perfil::after {
-            content: "";
-            position: absolute; 
-            top: 0;
-            right: 0;
-            width: 85px; 
-            height: 100%;
-            background-color: var( --main-color); /* Azul claro */
-            z-index: 1;
-            
-        }
-
-        /* --- Lado Derecho: Información --- */
-        .info-perfil {
-            width: 65%;
-            padding: 30px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }   
-
-        .nombre-perfil {
-            font-family: var(--condensed-font); 
-            color: var(--accent-color); /* Azul oscuro */
-            margin-top: 0;
-            margin-bottom: 15px;
-            letter-spacing: 1px;
-        }
-
-        .descripcion-perfil {
-            font-family: var(--flex-font); 
-            font-style: italic;
-            line-height: 1.6;
-            color: var(--grey-800); 
-            margin-bottom: 20px;
-        }
-
-        .lista-perfil {
-            list-style: none;
-            padding: 0;
-            margin: 0 0 20px 0;
-            display: grid;
-            grid-template-columns: 280px 1fr;  
-            row-gap: 8px; /* Separación entre filas */
-            column-gap: 15px; 
-        }
-
-        .lista-perfil li {
-            display: contents; 
-        }
-
-        .lista-perfil .etiq {
-            font-weight: 700;
-            color: var(--black);
-        }
-
-        
-        .lista-perfil .valor {
-            color: var(--grey-800);
-        }
-
-       
-        
-        .contacto-perfil a {/* Estilos del Enlace de Correo  */
-            color: var(--main-color); 
-            text-decoration: none;
-            font-weight: 500;
-            transition: color 0.3s ease;
-        } 
-        
-         /* Cuando el enlace está ACTIVO (siendo clickeado) */
-        .contacto-perfil a:active {
-            color: var(--accent-color); 
-            text-decoration: underline;
-        }
-        
-        
-        
-       
-    </style>
+    <link rel="stylesheet" href="../css/style.css">
 
 </head>
-<body>
+<body class="body-profile">
     
-    <header></header>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">ATI
+                <span class="ucv">[UCV]</span> Log
+            </a>
+
+            <!-- Formulario de búsqueda -->
+            <form class="form-busq">
+                <input type="text" placeholder="Nombre...">
+                <button type="submit">Buscar</button>
+            </form>
+
+             <!-- Ícono de usuario -->
+            <div class="circulo-usuario">
+                <img src="../icon/userIcon.svg" alt="Usuario" class="icon-us">
+            </div>  
+
+        </nav>
+    </header>
     
-    <section>
+    <section class="seccion-profile">
 
         <div class="tarjeta-pefil">
             <!-- Lado Izquierdo: La Imagen -->
@@ -191,8 +84,10 @@
         </div>
         
     </section>
-
-    <footer></footer>   
+    <br>
+    <footer>
+        <p>Copyright © 2026 Escuela de computación - ATI. Todos los derechos reservados</p>
+    </footer>   
     
 </body>
 </html>
