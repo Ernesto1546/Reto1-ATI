@@ -1,0 +1,15 @@
+const profile = {	
+	"name":"Ernesto Pantaleo",
+	"description":"Soy estudiante de Computación en la Universidad Central de Venezuela (UCV), 
+                    actualmente cursando el septimo semestre de la carrera. Entre mis pasatiempos se encuentran escuchar música y hacer ejercicio.",
+	"color": "Azul",
+	"book": ["Caballo de Troya"],
+	"music": ["Rock"],
+	"video_game": ["Tetris"],
+	"language":["C", "C++", "Prolog", "Haskell", "Python", "Java"],
+	"email":"pantaleoernesto4@gmail.com",
+	"ci":"25013703",
+	"gender": "masculino",
+	"birth_date":"21/03/1997",
+	"image_ext": ".jpg"
+} 
