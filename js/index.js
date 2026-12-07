@@ -1,33 +1,47 @@
 
 document.addEventListener("DOMContentLoaded", function() {
 
+
+    
+    const urlParams = new URLSearchParams(window.location.search);
+    const idioma = urlParams.get("lang") || "ES";
+
+     let configActual;
+    if (idioma === "EN") {
+        configActual = configEN;
+    } else if (idioma === "PT") {
+        configActual = configPT;
+    } else {
+        configActual = config;
+    }
+    
+
+
     const logoLink = document.getElementById("logo");
-    if (logoLink && config.site) {
-        logoLink.innerHTML = `${config.site[0]}<span class="ucv"> ${config.site[1]} </span>${config.site[2]}`;
+    if (logoLink && configActual.site) {
+        logoLink.innerHTML = `${configActual.site[0]}<span class="ucv"> ${configActual.site[1]} </span>${configActual.site[2]}`;
     }
 
     const tituloSemestre = document.getElementById("titulo-semestre");
-    if (tituloSemestre && config.semester) {
-        tituloSemestre.innerText = config.semester;
+    if (tituloSemestre && configActual.semester) {
+        tituloSemestre.innerText = configActual.semester;
     }
 
     const botonBusqueda = document.getElementById("boton");
-    if (botonBusqueda && config.search) {
-        botonBusqueda.innerText = config.search;
+    if (botonBusqueda && configActual.search) {
+        botonBusqueda.innerText = configActual.search;
     }
 
     const footerTexto = document.getElementById("footer-text");
-    if (footerTexto && config.copyRight) {
-        footerTexto.innerText = config.copyRight;
+    if (footerTexto && configActual.copyRight) {
+        footerTexto.innerText = configActual.copyRight;
     }
-});
 
+    /*Listado de perfiles*/ 
 
-/*Listado de perfiles*/ 
+ const contenedorTarjetas = document.getElementById("tabla-estudiantes");
 
-const contenedorTarjetas = document.getElementById("tabla-estudiantes");
-
-if (contenedorTarjetas && typeof profiles !== "undefined") {
+ if (contenedorTarjetas && typeof profiles !== "undefined") {
     contenedorTarjetas.innerHTML = "";
      profiles.forEach(function(perfil) {
          
@@ -74,4 +88,6 @@ if (contenedorTarjetas && typeof profiles !== "undefined") {
 }else{
     console.error("No se encontró el contenedor o la variable 'profiles' no está definida.");
 }
+
+});
 
