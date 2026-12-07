@@ -9,6 +9,10 @@
     <link rel="icon" sizes="192x192" href="icon/logo-192x192.png">
 
      <link rel="stylesheet" href="css/style.css">
+     
+     <script type="text/javascript" src="conf/configES.json" defer></script>
+     <script type="text/javascript" src="js/index.js" defer></script>
+
 
 </head>
 
@@ -18,20 +22,19 @@
 <body class="body-index">
     <header>
         <nav>
-            <a href="index.html" class="logo">ATI
-                <span class="ucv">[UCV]</span> Log
+            <a href="index.html" class="logo" id="logo"> 
             </a>
 
-            <!-- Formulario de búsqueda -->
-            <form class="form-busq">
-                <input type="text" placeholder="Nombre...">
-                <button type="submit">Buscar</button>
+            
+            <form class="form-busq" id="form-busqueda">
+                <input type="text" placeholder="Nombre..." id="input-busqueda">
+                <button type="submit" id="boton"></button>
             </form>
 
-             <!-- Ícono de usuario -->
+           
             <div class="circulo-usuario">
                 <img src="icon/userIcon.svg" alt="Usuario" class="icon-us">
-            </div> 
+            </div>  
             
             <div class="menu-barras">
                 <img src="icon/menuIcon.svg" alt="Menú">
@@ -41,66 +44,11 @@
     </header>
 
     <section class="seccion-index">
-        <h2 class="titulo-semestre">Semestre 2026-2</h2>
-        <div class="tabla-estudiantes">
+        <h2 class="titulo-semestre" id="titulo-semestre"></h2>
+        
+        <div class="tabla-estudiantes" id="tabla-estudiantes">
 
-            <!-- Tarjeta 1 -->
-            <a href="25013703/profile.html" class="tarjeta-est">
-                <picture>
-                    <source media="(min-width: 769px)" srcset="25013703/25013703Big.jpg">
-                    <img src="25013703/25013703Small.jpg" alt="Ernesto Pantaleo">
-                </picture>
-                
-                <div class="info-tar">
-                    <h3>Ernesto Pantaleo</h3>
-                    <div class="color-bar"></div>
-                </div>
-            </a>
-
-            <!-- Tarjeta 2 -->
-             <div class="tarjeta-est">
-                <img src="Dummies/Dummy1.png" alt="Helena Torres">
-                <div class="info-tar">
-                    <h3>Helena Torres</h3>
-                    <div class="color-bar"></div>
-                </div>
-            </div>
-
-            <!-- Tarjeta 3 -->
-             <div class="tarjeta-est">
-                <img src="Dummies/Dummy2.png" alt="Carlos Blanco">
-                <div class="info-tar">
-                    <h3>Carlos Blanco</h3>
-                    <div class="color-bar"></div>
-                </div>
-             </div>
-
-             <!-- Tarjeta 4 -->
-             <div class="tarjeta-est">
-                <img src="Dummies/Dummy3.png" alt="Juan Gutierrez">
-                <div class="info-tar">
-                    <h3>Juan Gutierrez</h3>
-                    <div class="color-bar"></div>
-                </div>
-             </div>
-
-             <!-- Tarjeta 5 -->
-             <div class="tarjeta-est">
-                <img src="Dummies/Dummy4.png" alt="Isabel Contreras">
-                <div class="info-tar">
-                    <h3>Isabel Contreras</h3>
-                    <div class="color-bar"></div>
-                </div>
-             </div>
-
-             <!-- Tarjeta 6 -->
-             <div class="tarjeta-est">
-                <img src="Dummies/Dummy5.png" alt="Gabriel Vargas">
-                <div class="info-tar">
-                    <h3>Gabriel Vargas</h3>
-                    <div class="color-bar"></div>
-                </div>
-             </div>
+            
 
             
 
@@ -110,7 +58,7 @@
     </section>
 
     <footer>
-        <p>Copyright © 2026 Escuela de computación - ATI. Todos los derechos reservados</p>
+        <p id="footer-text"></p>
     </footer>
     
 </body>
