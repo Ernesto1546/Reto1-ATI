@@ -12,19 +12,21 @@
     
     <link rel="stylesheet" href="css/style.css">
 
+    <script type="text/javascript" src="conf/configES.json" defer></script>
+    <script type="text/javascript" src="25013703/profile.json" defer></script>
+    <script type="text/javascript" src="js/profile.js" defer></script>
+
 </head>
 <body class="body-profile">
     
     <header>
         <nav>
-            <a href="index.html" class="logo">ATI
-                <span class="ucv">[UCV]</span> Log
-            </a>
+            <a href="index.html" class="logo" id="logo"></a>
 
             <!-- Formulario de búsqueda -->
-            <form class="form-busq">
+            <form class="form-busq" id="form-busq">
                 <input type="text" placeholder="Nombre...">
-                <button type="submit">Buscar</button>
+                <button type="submit" id="boton"></button>
             </form>
 
              <!-- Ícono de usuario -->
@@ -101,7 +103,7 @@
     </section>
     <br>
     <footer>
-        <p>Copyright © 2026 Escuela de computación - ATI. Todos los derechos reservados</p>
+        <p id="footer-text"></p>
     </footer>   
     
 </body>
