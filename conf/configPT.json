@@ -1,4 +1,4 @@
-const configPT = {
+const configPT = { 
 	"site": ["ATI","[UCV]","Log"],
 	"semester": "Semestre 2026-1",
 	"home": "Início",
@@ -13,5 +13,6 @@ const configPT = {
 	"language":"Linguagens de programação aprendidas",
 	"email":"Se precisar entrar em contato comigo, pode escrever para [email]",
 	"search": "Buscar",
-	"profile": "Meu perfil"
+	"profile": "Meu perfil",
+	"noResults": "Não há perfis com o nome: [query]"
 }

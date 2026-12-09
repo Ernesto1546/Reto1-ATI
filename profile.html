@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ernesto Pantaleo</title>
+    <title id="titulo"></title>
 
     
     <link rel="icon" sizes="32x32" href="icon/logo-32x32.png">
@@ -32,8 +32,8 @@
             <a href="index.html" class="logo" id="logo"></a>
 
             <!-- Formulario de búsqueda -->
-            <form class="form-busq" id="form-busq">
-                <input type="text" placeholder="Nombre...">
+            <form class="form-busq" id="form-busqueda" action="index.html" method="GET">
+                <input type="text" id="input-busqueda" name="q" placeholder="Nombre...">
                 <button type="submit" id="boton"></button>
             </form>
 

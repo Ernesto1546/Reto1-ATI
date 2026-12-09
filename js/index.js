@@ -40,6 +40,9 @@ document.addEventListener("DOMContentLoaded", function() {
     /*Listado de perfiles*/ 
 
  const contenedorTarjetas = document.getElementById("tabla-estudiantes");
+ 
+ const mensajeVacio = document.getElementById("mensaje-vacio"); /**/
+ let tarjetasHTML = []; /**/
 
  if (contenedorTarjetas && typeof profiles !== "undefined") {
     contenedorTarjetas.innerHTML = "";
@@ -49,7 +52,7 @@ document.addEventListener("DOMContentLoaded", function() {
          enlace.href = `profile.html?ci=${perfil.ci}`;
          enlace.classList.add("tarjeta-est");
 
-
+         enlace.setAttribute("data-nombre", perfil.name.toLowerCase()); /**/
 
          const picture = document.createElement("picture");
 
@@ -83,11 +86,59 @@ document.addEventListener("DOMContentLoaded", function() {
          enlace.appendChild(infoDiv);
 
          contenedorTarjetas.appendChild(enlace);
+         tarjetasHTML.push(enlace); /**/
       });
 
 }else{
     console.error("No se encontró el contenedor o la variable 'profiles' no está definida.");
 }
+
+
+
+
+
+/**/
+const inputBusqueda = document.getElementById("input-busqueda");
+if (inputBusqueda) {
+     const formBusqueda = document.getElementById("form-busqueda");
+     if (formBusqueda) {
+            formBusqueda.addEventListener("submit", function(e) {
+                e.preventDefault();
+            });
+        }
+    inputBusqueda.addEventListener("input", function() {
+            const query = inputBusqueda.value.toLowerCase().trim();
+            let encontrados = 0;
+
+            tarjetasHTML.forEach(function(tarjeta) {
+                const nombre = tarjeta.getAttribute("data-nombre");
+                if (nombre.includes(query)) {
+                    tarjeta.style.display = "flex"; // Mostrar
+                    encontrados++;
+                } else {
+                    tarjeta.style.display = "none";  // Ocultar
+                }
+            });
+
+            if (encontrados === 0) {
+                const partes = configActual.noResults.split("[query]");
+                const htmlMensaje = `${partes[0]}<span class="query-resaltado">${inputBusqueda.value}</span>${partes[1] || ""}`;
+                mensajeVacio.innerHTML = htmlMensaje;
+                mensajeVacio.style.display = "block";
+                
+            } else {
+                mensajeVacio.style.display = "none";
+            }
+            
+        });
+
+}
+const queryUrl = urlParams.get("q");
+    if (queryUrl && inputBusqueda) {
+        inputBusqueda.value = queryUrl;
+        inputBusqueda.dispatchEvent(new Event("input"));
+    }
+
 
 });
 

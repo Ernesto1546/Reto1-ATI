@@ -4,6 +4,17 @@
 /*------------------------------css index----------------------------------*/
 
 
+        #mensaje-vacio {
+            color: var(--main-color);
+            text-align: center;
+            padding: 20px;
+            font-weight: bold;
+        }
+        #mensaje-vacio .query-resaltado {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+
         .menu-barras {
             display: none;
             color: var(--white);

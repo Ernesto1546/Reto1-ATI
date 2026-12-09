@@ -49,12 +49,14 @@ document.addEventListener("DOMContentLoaded", function() {
         /*singular o plural */
         const etiqueta = arregloValores.length === 1 ? textosConfig[0] : textosConfig[1];
         const valor = arregloValores.join(", ");
-        return { etiqueta, valor };
+        return { etiqueta, valor }; 
 
     }
 
     /*colocar los datos de perfil en en html */
     /*nombre y descripcion */
+    document.getElementById("titulo").innerText = perfilActual.name;
+
     document.getElementById("nombre-p").innerText = perfilActual.name;
     document.getElementById("descripcion-p").innerText = perfilActual.description;
     /*foto */
