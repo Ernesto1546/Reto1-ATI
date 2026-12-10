@@ -3,18 +3,21 @@
         
 /*------------------------------css index----------------------------------*/
 
-
+        
+        /*estilo base para el contenedor del mensaje (aparece cuando la búsqueda no encuentra nada)*/
         #mensaje-vacio {
             color: var(--main-color);
             text-align: center;
             padding: 20px;
             font-weight: bold;
         }
+        /*estilo para el nombre buscado dentro del mensaje*/
         #mensaje-vacio .query-resaltado {
             color: var(--accent-color);
             font-weight: bold;
         }
 
+        /*estilo para el menu hamburguesa*/
         .menu-barras {
             display: none;
             color: var(--white);
@@ -142,16 +145,15 @@
             font-size: 2em;
         }
 
-        
+        /*contenedor de la cuadricula de estudiante*/
         .tabla-estudiantes {
             
             display: grid;
-            
             grid-template-columns: repeat(3, 1fr);
             gap: 20px;
 
         }
-        
+        /*estilo base de cada tarjeta de estudiante*/
         .tarjeta-est {
             
             display: flex;
@@ -165,13 +167,14 @@
             transition: transform 0.3s ease, box-shadow 0.3s ease;
             
         }
-        
+        /*efecto al pasar el raton*/
         .tarjeta-est:hover {
             transform: scale(1.05) rotate(2deg); 
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); 
-            z-index: 10; 
+            box-shadow: 0 10px 20px var(--grey-950); 
+            z-index: 10;
+            
         }
-        
+        /*efecto hover sobre la barra de color inferior*/
         .tarjeta-est:hover .color-bar {
             background-color: var(--accent-color); 
             transition: background-color 0.3s ease; 
@@ -219,15 +222,10 @@
         }
 
         
-        
-        
-        
-        
-        
-
-        
+      
 /*-------------------------------css profile---------------------------------*/
          
+        /*estilo general de body en profile*/
         .body-profile {
             font-family: var(--primary-font); 
             background-color: var(--grey-50); 
@@ -238,19 +236,15 @@
             min-height: 100vh;       
 
         }
-        
-
-
+        /*seccion que contiene la tarjeta de perfil*/
         .seccion-profile {
             display: flex;
             justify-content:center;
             padding: 0;
             width: 100%;
-        
-
-            
+    
         }
-
+        /*tarjeta principal de perfil*/
         .tarjeta-perfil {
             display: flex;
             flex-direction:row;
@@ -273,8 +267,6 @@
             border-bottom-right-radius: 85px;  
             position: relative;
             z-index: 2; 
-
-        
            
         }
 
@@ -303,7 +295,7 @@
             
 
         }   
-
+        /*estilos para el nombre del estudiante*/
         .nombre-perfil {
             font-family: var(--condensed-font); 
             color: var(--main-color); 
@@ -312,7 +304,7 @@
             letter-spacing: 1px;
             font-size: 1cm;
         }
-
+        /*estilos para la descripcion*/
         .descripcion-perfil {
             font-family: var(--flex-font); 
             font-style: italic;
@@ -320,7 +312,7 @@
             color: var(--grey-800); 
             margin-bottom: 20px;
         }
-        
+        /* Crea una cuadrícula de dos columnas (etiqueta y valor) para la lista de datos */
         .lista-perfil {
             list-style: none;
             padding: 0;
@@ -334,12 +326,12 @@
         .lista-perfil li {
             display: contents; 
         }
-
+        /* Estilo para la etiqueta en negrita y color negro */
         .lista-perfil .etiq {
             font-weight: 700;
             color: var(--black);
         }
-        
+        /* Estilo para el valor en color gris oscuro */
         .lista-perfil .valor {
             color: var(--grey-800);
         }
@@ -355,13 +347,6 @@
             color: var(--accent-color); 
             text-decoration: underline;
         }
-
-
-
-
-
-
-
 
 
 
@@ -409,6 +394,52 @@
         border-bottom-right-radius: 85px;
         
     }
+
+/*----------------------------------------------------------*/
+/* Añade espacio y transición suave al header cuando el menú móvil está abierto */
+#header-principal.mostrar-menu {
+    padding-bottom: 20px;
+    transition: padding 0.3s ease;
+}
+/* Convierte el nav en un contenedor flexible que permite el salto de línea para apilar los elementos */
+#header-principal.mostrar-menu nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Coloca el logo en primer lugar y hace que ocupe todo el espacio disponible a la izquierda */
+#header-principal.mostrar-menu .logo {
+    order: 1;
+    flex: 1;
+}
+
+/* Posiciona el botón de hamburguesa en segundo lugar (a la derecha del logo) */
+#header-principal.mostrar-menu .menu-barras {
+    order: 2;
+}
+/* Coloca la barra de búsqueda en tercera posición (fila completa) con líneas separadoras arriba y abajo */
+#header-principal.mostrar-menu .form-busq {
+    order: 3;
+    display: flex;
+    width: 100%;
+    
+    border-block: 2px solid var(--white); 
+    padding-block: 15px;                 
+    margin-block: 10px;                  
+}
+/* Posiciona el círculo del usuario en cuarta posición (fila final) y lo alinea a la derecha */
+#header-principal.mostrar-menu .circulo-usuario {
+    
+    order: 4;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    
+}
+
 
    
  
